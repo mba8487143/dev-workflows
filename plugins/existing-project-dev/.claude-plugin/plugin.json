@@ -1,0 +1,7 @@
+{
+  "name": "existing-project-dev",
+  "version": "1.0.0",
+  "description": "Senior developer workflow for working on existing/production codebases. Explores the system before changing it, preserves existing behavior, makes minimal safe changes, and keeps docs synchronized.",
+  "author": "mba8487143",
+  "keywords": ["existing-codebase", "senior-developer", "safe-change", "documentation", "backend"]
+}

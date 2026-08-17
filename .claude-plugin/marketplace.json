@@ -1,0 +1,16 @@
+{
+  "name": "tecbeck-dev-workflows",
+  "owner": {
+    "name": "mba8487143"
+  },
+  "plugins": [
+    {
+      "name": "existing-project-dev",
+      "source": "./plugins/existing-project-dev"
+    },
+    {
+      "name": "new-project-architect",
+      "source": "./plugins/new-project-architect"
+    }
+  ]
+}

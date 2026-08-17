@@ -1,0 +1,7 @@
+{
+  "name": "new-project-architect",
+  "version": "1.0.0",
+  "description": "Senior architect + developer workflow for starting a brand-new project. Establishes requirements, business logic, architecture, and documentation before writing code.",
+  "author": "mba8487143",
+  "keywords": ["new-project", "architecture", "greenfield", "documentation", "backend"]
+}
