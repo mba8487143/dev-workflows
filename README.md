@@ -1,4 +1,4 @@
-# Tecbeck Dev Workflows — Claude Code Plugin Marketplace
+# Bilawal Ali Dev Workflows — Claude Code Plugin Marketplace
 
 Two Claude Code skills that turn Claude into a disciplined senior developer / architect:
 
