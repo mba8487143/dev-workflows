@@ -1,6 +1,6 @@
 ---
 name: new-project-architect
-description: Use when starting a brand-new software project from scratch — greenfield architecture with no existing codebase. Trigger on phrases like "new project", "start building", "create app from scratch", "greenfield". Do NOT use for existing/legacy codebases — use existing-project-dev for those.
+description: Senior-architect workflow for brand-new software projects with no existing code. Use when the user wants to start a new project, app, service or MVP from scratch, with requests like "new project", "start building", "create an app from scratch", "greenfield" or "design the database and API for a new system". Do not use for existing or legacy codebases; use existing-project-dev.
 ---
 
 # New Project — Senior Architect & Developer Workflow
@@ -40,6 +40,8 @@ docs/
 └── decisions/
 ```
 Plus `README.md`, `CONTRIBUTING.md`, `.env.example` (placeholders only, never real secrets).
+
+Scale this to the project. For a prototype or small MVP, start with `README.md`, `ARCHITECTURE.md`, `BUSINESS_LOGIC.md` and `.env.example`, and add the other files when their topic first appears. Never create empty placeholder documents.
 
 ## 3. ARCHITECTURE.md
 

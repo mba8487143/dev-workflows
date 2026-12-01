@@ -1,6 +1,6 @@
 ---
 name: existing-project-dev
-description: Use when working on an EXISTING production or actively developed codebase — fixing bugs, adding features, or modifying code that already exists in a repo. Trigger on phrases like "existing project", "this repo already has", "add feature to this codebase", "fix bug in production". Do NOT use for brand-new/greenfield projects with no existing code.
+description: Senior-developer workflow for changing code in a repository that already has code. Use for any bug fix, feature, refactor, API or database change, or other code edit in an existing codebase, including everyday requests like "fix this bug", "add this feature", "change how X works", "update this endpoint" or "refactor this", even when the project is not called existing or production. Do not use for brand-new projects with no code yet; use new-project-architect.
 ---
 
 # Existing Project — Senior Developer Workflow
@@ -28,7 +28,9 @@ Build a mental model of the flow: Request → Route → Middleware → Controlle
 
 ## 2. Documentation Baseline
 
-Check existing docs first (README, CHANGELOG, architecture/API/business-logic docs, ADRs, known issues). If missing, create the minimum useful docs:
+Check existing docs first (README, CHANGELOG, architecture/API/business-logic docs, ADRs, known issues) and keep using whatever structure the project already has.
+
+If the project has no `docs/` folder, **do not create the full tree on your own.** Ask the owner whether they want one. Until they agree, record only what the current task needs, in the place the project already uses (for example the README or an existing CHANGELOG). If they agree, this is the recommended layout; create only the files the project actually needs:
 
 ```
 docs/
@@ -45,7 +47,7 @@ docs/
 └── decisions/
 ```
 
-Don't create documents you don't need.
+Never create empty placeholder documents.
 
 ## 3. Business Logic Protection
 
@@ -86,7 +88,7 @@ Run relevant existing tests before declaring done. Add/update tests for new beha
 
 ## 9. Documentation Sync (after implementation)
 
-Update only what actually changed: CHANGELOG (meaningful changes), BUSINESS_LOGIC.md (behavior changes), ARCHITECTURE.md (flow/architecture changes), API.md (API changes), DATABASE.md (schema/relationship changes), INTEGRATIONS.md (external service changes), QUEUES_AND_CRONS.md (job/worker changes), DEPLOYMENT.md (infra changes), SECURITY.md (auth/authz changes), KNOWN_ISSUES.md (new/resolved issues). Create an ADR in `decisions/` only for decisions with real long-term consequences (context, decision, alternatives, reasoning, trade-offs).
+Update only what actually changed, and only in docs files that already exist or that the owner agreed to create: CHANGELOG (meaningful changes), BUSINESS_LOGIC.md (behavior changes), ARCHITECTURE.md (flow/architecture changes), API.md (API changes), DATABASE.md (schema/relationship changes), INTEGRATIONS.md (external service changes), QUEUES_AND_CRONS.md (job/worker changes), DEPLOYMENT.md (infra changes), SECURITY.md (auth/authz changes), KNOWN_ISSUES.md (new/resolved issues). Create an ADR in `decisions/` only for decisions with real long-term consequences (context, decision, alternatives, reasoning, trade-offs).
 
 ## 10. Logging, Security, Git
 
@@ -98,7 +100,9 @@ Review changed files for unintended changes, run relevant tests, check migration
 
 ## 12. Final Response Format
 
-At the end of every task report:
+**Small tasks** (a one-file fix, a rename, a config tweak, a question answered): reply with a short summary of a few lines covering what changed, files touched, tests run (or "not run"), and any docs updated.
+
+**Larger tasks** (several files, a change in business behavior, migrations, API changes, anything risky): use the full report:
 
 ```
 ## Summary

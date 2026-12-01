@@ -109,9 +109,9 @@ Update anytime with:
 
 > ⚠️ **Note:** `/plugin` commands work in the Claude Code CLI only. They are **not** available inside the Claude Desktop app's "Code" tab, which runs a separate system with its own slash commands.
 
-### Option 2 — Manual install (works everywhere)
+### Option 2 — Manual install (Claude Code without `/plugin`)
 
-If you're using Claude Desktop, Cowork, or any environment where `/plugin` isn't available, clone the repo and copy the skill folders directly into your local skills directory:
+If your Claude Code setup doesn't support `/plugin`, clone the repo and copy the skill folders directly into your personal Claude Code skills directory:
 
 ```bash
 mkdir -p ~/.claude/skills
@@ -122,7 +122,7 @@ cp -r temp/plugins/new-project-architect/skills/new-project-architect ./
 rm -rf temp
 ```
 
-This places both skills in `~/.claude/skills/`, where compatible Claude environments pick them up automatically.
+This places both skills in `~/.claude/skills/`, which Claude Code reads. The Claude app (web, desktop chat) does not read this folder: add skills there from the app's settings instead. Other agents that support SKILL.md files use their own skills folder, so check your agent's documentation.
 
 ---
 
@@ -173,6 +173,9 @@ docs/
 
 **Can I customize the instructions?**
 ✏️ Yes. After installing manually (Option 2), edit the `SKILL.md` files directly in `~/.claude/skills/` to match your team's conventions.
+
+**Will it create a whole `docs/` folder in my project?**
+📁 No. On an existing project, `existing-project-dev` asks before creating a `docs/` folder and only creates the files the project needs. On a new project, `new-project-architect` starts small and adds docs as topics appear.
 
 **Does this work with any programming language or framework?**
 🌐 Yes — the workflow is language/framework-agnostic. It focuses on process (exploration, planning, documentation, safety) rather than specific syntax.
